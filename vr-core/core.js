@@ -870,7 +870,7 @@ window.HW = (function () {
     Promise.all([vrSup, arSup]).then(([v, a]) => {
       if (v || a || !mrBtn || !note) return;
       if (!/iPhone|iPad|iPod|Android|Mobile|KAKAOTALK/i.test(navigator.userAgent || '')) return;
-      note.textContent = "이 브라우저(아이폰·카카오톡 안 등)에서는 '내 방에서 시작'이 없어요. '화면으로 보기'로 보세요.";
+      note.textContent = "이 브라우저(아이폰·카카오톡 안 등)에서는 '내 방에서 시작'이 없어요. '웹으로 보기'로 보세요.";
     });
     if (opts.anchor) placeAnchor.copy(opts.anchor);
     // 오류가 나면 화면에 잠깐 보여 준다(휴대폰·헤드셋에서 시험할 때 원인 찾기용)

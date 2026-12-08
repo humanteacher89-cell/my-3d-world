@@ -27,7 +27,7 @@
   b.innerHTML = '<img src="../korean/brand/symbol.svg" alt="한글원샷">';
   b.onclick = (e) => { if (!confirm('한글원샷으로 갈까요? 지금 하던 것은 처음부터 다시 해야 해요.')) e.preventDefault(); };
   document.body.appendChild(b);
-  // 시작 카드가 닫히면(화면으로 보기) 왼쪽 위 로고를 보인다
+  // 시작 카드가 닫히면(웹으로 보기) 왼쪽 위 로고를 보인다
   const cover = document.getElementById('cover');
   const sync = () => document.body.classList.toggle('os-play', !!cover && getComputedStyle(cover).display === 'none');
   if (cover) new MutationObserver(sync).observe(cover, { attributes: true, attributeFilter: ['style', 'class', 'hidden'] });

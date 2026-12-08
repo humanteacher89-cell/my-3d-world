@@ -186,7 +186,7 @@ async function main() {
   setupEnv();
 
   $('loading').style.display = 'none';
-  $('flatBtn').disabled = false; $('flatBtn').textContent = '화면으로 보기';
+  $('flatBtn').disabled = false; $('flatBtn').textContent = '웹으로 보기';
   placeAt('spawn');
   if (Q.get('shot')) { startFlat(); placeAt(Q.get('shot')); }
   window.PLAZA = { camera, rig, scene, renderer, composer, placeAt, talk: () => riniTalk(), look: (y, p = 0) => { yaw = y; pitch = p; }, tick: (t, dt = 1 / 60) => { for (const f of anim) f(t, dt); }, ready: true };
